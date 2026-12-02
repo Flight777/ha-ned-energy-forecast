@@ -3,7 +3,7 @@
     "step": {
       "user": {
         "title": "Nationaal Energie Dashboard",
-        "description": "Enter your NED API key. Create one for free at https://ned.nl under your account (API keys).",
+        "description": "Enter your NED API key. Create one for free at {ned_url} under your account (API keys).",
         "data": { "api_key": "API key" },
         "data_description": { "api_key": "The API key from your ned.nl account." }
       },
