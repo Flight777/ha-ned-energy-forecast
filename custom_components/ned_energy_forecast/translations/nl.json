@@ -1,0 +1,109 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Nationaal Energie Dashboard",
+        "description": "Vul je NED API-sleutel in. Je maakt er gratis een aan op https://ned.nl onder je account (API keys).",
+        "data": {
+          "api_key": "API-sleutel"
+        },
+        "data_description": {
+          "api_key": "De API-sleutel uit je ned.nl-account."
+        }
+      },
+      "reauth_confirm": {
+        "title": "Integratie opnieuw authenticeren",
+        "description": "De NED API-sleutel wordt niet meer geaccepteerd. Vul een nieuwe in.",
+        "data": {
+          "api_key": "API-sleutel"
+        },
+        "data_description": {
+          "api_key": "De API-sleutel uit je ned.nl-account."
+        }
+      },
+      "reconfigure": {
+        "description": "Vervang de NED API-sleutel.",
+        "data": {
+          "api_key": "API-sleutel"
+        },
+        "data_description": {
+          "api_key": "De API-sleutel uit je ned.nl-account."
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "Ongeldige authenticatie",
+      "cannot_connect": "Kan geen verbinding maken",
+      "unknown": "Onverwachte fout"
+    },
+    "abort": {
+      "already_configured": "Service is al geconfigureerd",
+      "single_instance_allowed": "Al geconfigureerd. Slechts één configuratie mogelijk.",
+      "reauth_successful": "Herauthenticatie geslaagd",
+      "reconfigure_successful": "Herconfiguratie geslaagd"
+    }
+  },
+  "entity": {
+    "sensor": {
+      "wind_onshore": {
+        "name": "Wind op land"
+      },
+      "wind_offshore": {
+        "name": "Wind op zee"
+      },
+      "solar": {
+        "name": "Zon"
+      },
+      "load": {
+        "name": "Elektriciteitsvraag"
+      },
+      "renewable": {
+        "name": "Wind en zon"
+      },
+      "residual_load": {
+        "name": "Restvraag"
+      },
+      "renewable_share": {
+        "name": "Aandeel wind en zon"
+      }
+    }
+  },
+  "exceptions": {
+    "not_loaded": {
+      "message": "NED Energy Forecast is niet geladen."
+    }
+  },
+  "services": {
+    "get_forecast": {
+      "name": "Voorspelling ophalen",
+      "description": "Geeft de uurwaarden van één of meer reeksen: gemeten waar beschikbaar, anders voorspeld (tot 7 dagen vooruit).",
+      "fields": {
+        "series": {
+          "name": "Reeksen",
+          "description": "De reeksen om terug te geven."
+        },
+        "start": {
+          "name": "Start",
+          "description": "Waarden vanaf dit moment. Standaard: nu."
+        },
+        "end": {
+          "name": "Eind",
+          "description": "Waarden tot dit moment. Standaard: einde van de voorspelling."
+        }
+      }
+    }
+  },
+  "selector": {
+    "series": {
+      "options": {
+        "wind_onshore": "Wind op land",
+        "wind_offshore": "Wind op zee",
+        "solar": "Zon",
+        "load": "Elektriciteitsvraag",
+        "renewable": "Wind en zon",
+        "residual_load": "Restvraag",
+        "renewable_share": "Aandeel wind en zon"
+      }
+    }
+  }
+}

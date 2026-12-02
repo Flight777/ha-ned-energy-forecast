@@ -1,0 +1,16 @@
+{
+  "entity": {
+    "sensor": {
+      "wind_onshore": { "default": "mdi:wind-turbine" },
+      "wind_offshore": { "default": "mdi:wind-turbine" },
+      "solar": { "default": "mdi:solar-power-variant" },
+      "load": { "default": "mdi:transmission-tower" },
+      "renewable": { "default": "mdi:leaf" },
+      "residual_load": { "default": "mdi:transmission-tower-import" },
+      "renewable_share": { "default": "mdi:percent" }
+    }
+  },
+  "services": {
+    "get_forecast": { "service": "mdi:chart-timeline-variant" }
+  }
+}

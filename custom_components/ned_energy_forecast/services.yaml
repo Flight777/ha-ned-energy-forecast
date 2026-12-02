@@ -1,0 +1,22 @@
+get_forecast:
+  fields:
+    series:
+      required: true
+      selector:
+        select:
+          multiple: true
+          translation_key: series
+          options:
+            - wind_onshore
+            - wind_offshore
+            - solar
+            - load
+            - renewable
+            - residual_load
+            - renewable_share
+    start:
+      selector:
+        datetime:
+    end:
+      selector:
+        datetime:

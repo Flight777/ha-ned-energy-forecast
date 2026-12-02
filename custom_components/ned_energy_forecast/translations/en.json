@@ -1,0 +1,72 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Nationaal Energie Dashboard",
+        "description": "Enter your NED API key. Create one for free at https://ned.nl under your account (API keys).",
+        "data": { "api_key": "API key" },
+        "data_description": { "api_key": "The API key from your ned.nl account." }
+      },
+      "reauth_confirm": {
+        "title": "Reauthenticate integration",
+        "description": "The NED API key is no longer accepted. Enter a new one.",
+        "data": { "api_key": "API key" },
+        "data_description": { "api_key": "The API key from your ned.nl account." }
+      },
+      "reconfigure": {
+        "description": "Replace the NED API key.",
+        "data": { "api_key": "API key" },
+        "data_description": { "api_key": "The API key from your ned.nl account." }
+      }
+    },
+    "error": {
+      "invalid_auth": "Invalid authentication",
+      "cannot_connect": "Failed to connect",
+      "unknown": "Unexpected error"
+    },
+    "abort": {
+      "already_configured": "Service is already configured",
+      "single_instance_allowed": "Already configured. Only a single configuration possible.",
+      "reauth_successful": "Re-authentication was successful",
+      "reconfigure_successful": "Re-configuration was successful"
+    }
+  },
+  "entity": {
+    "sensor": {
+      "wind_onshore": { "name": "Wind onshore" },
+      "wind_offshore": { "name": "Wind offshore" },
+      "solar": { "name": "Solar" },
+      "load": { "name": "Electricity load" },
+      "renewable": { "name": "Wind and solar" },
+      "residual_load": { "name": "Residual load" },
+      "renewable_share": { "name": "Wind and solar share" }
+    }
+  },
+  "exceptions": {
+    "not_loaded": { "message": "NED Energy Forecast is not loaded." }
+  },
+  "services": {
+    "get_forecast": {
+      "name": "Get forecast",
+      "description": "Returns the hourly values of one or more series, measured where available and forecast otherwise (up to 7 days ahead).",
+      "fields": {
+        "series": { "name": "Series", "description": "The series to return." },
+        "start": { "name": "Start", "description": "Return values from this moment onward. Defaults to now." },
+        "end": { "name": "End", "description": "Return values before this moment. Defaults to the end of the forecast." }
+      }
+    }
+  },
+  "selector": {
+    "series": {
+      "options": {
+        "wind_onshore": "Wind onshore",
+        "wind_offshore": "Wind offshore",
+        "solar": "Solar",
+        "load": "Electricity load",
+        "renewable": "Wind and solar",
+        "residual_load": "Residual load",
+        "renewable_share": "Wind and solar share"
+      }
+    }
+  }
+}
